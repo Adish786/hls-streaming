@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: video-streamig
+  web:
+    resources:
+      static-locations: file:videos/hls/
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+server:
+  port: 9090

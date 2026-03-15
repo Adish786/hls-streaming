@@ -1,4 +1,4 @@
-package com.javatechie;
+package com.hls;
 
 import org.springframework.http.*;
 import org.springframework.web.bind.annotation.*;
